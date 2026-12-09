@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/anshr0612/leetcode-performance/tree/master/0238-product-of-array-except-self) |
 | [0275-h-index-ii](https://github.com/anshr0612/leetcode-performance/tree/master/0275-h-index-ii) |
 | [0287-find-the-duplicate-number](https://github.com/anshr0612/leetcode-performance/tree/master/0287-find-the-duplicate-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/anshr0612/leetcode-performance/tree/master/0334-increasing-triplet-subsequence) |
 | [0414-third-maximum-number](https://github.com/anshr0612/leetcode-performance/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/anshr0612/leetcode-performance/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anshr0612/leetcode-performance/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/anshr0612/leetcode-performance/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/anshr0612/leetcode-performance/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/anshr0612/leetcode-performance/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anshr0612/leetcode-performance/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -743,4 +745,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/anshr0612/leetcode-performance/tree/master/1201-ugly-number-iii) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/anshr0612/leetcode-performance/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
