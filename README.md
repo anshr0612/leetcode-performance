@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3798-largest-even-number](https://github.com/anshr0612/leetcode-performance/tree/master/3798-largest-even-number) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anshr0612/leetcode-performance/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshr0612/leetcode-performance/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/anshr0612/leetcode-performance/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -489,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/anshr0612/leetcode-performance/tree/master/1768-merge-strings-alternately) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/anshr0612/leetcode-performance/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anshr0612/leetcode-performance/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/anshr0612/leetcode-performance/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
