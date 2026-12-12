@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/anshr0612/leetcode-performance/tree/master/0205-isomorphic-strings) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anshr0612/leetcode-performance/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/anshr0612/leetcode-performance/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/anshr0612/leetcode-performance/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/anshr0612/leetcode-performance/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/anshr0612/leetcode-performance/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anshr0612/leetcode-performance/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -483,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/anshr0612/leetcode-performance/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anshr0612/leetcode-performance/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/anshr0612/leetcode-performance/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/anshr0612/leetcode-performance/tree/master/0443-string-compression) |
 | [0658-find-k-closest-elements](https://github.com/anshr0612/leetcode-performance/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/anshr0612/leetcode-performance/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/anshr0612/leetcode-performance/tree/master/0922-sort-array-by-parity-ii) |
